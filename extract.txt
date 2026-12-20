@@ -1,0 +1,31 @@
+GA6 CHART EXTRACTION INSTRUCTIONS
+
+1. Open:
+   https://exam.sanand.workers.dev/tds-2026-09-ga6#hq-night-chart-server
+
+2. Sign in using the authorized IITM account.
+
+3. Check whether a chart is available.
+
+4. When a chart opens, record the exact assignment/chart ID.
+
+5. Read the revenue values for all 12 dates.
+   Do not estimate values from the chart.
+
+6. Record each date code and its exact whole-dollar revenue.
+
+7. Update report.json:
+   - assignment: exact chart ID
+   - values: all 12 date codes and revenue values
+
+8. Validate that there are exactly 12 entries.
+
+9. Upload report.json, README.md and extract.txt
+   to the same GitHub repository and commit.
+
+10. Copy the full commit SHA.
+
+11. Submit this format in GA6:
+    https://github.com/OWNER/REPOSITORY/blob/FULL_COMMIT_SHA/report.json
+
+12. Confirm that GA6 accepts the submission.
